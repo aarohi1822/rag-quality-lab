@@ -1,0 +1,158 @@
+{
+  "results": [
+    {
+      "method": "LLM judge (gpt-oss-120b)",
+      "n": 30,
+      "accuracy": 0.9333333333333333,
+      "kappa": 0.464285714285714,
+      "kappa_ci": [
+        -0.07142857142857194,
+        1.0
+      ],
+      "faithful_rate": 0.9333333333333333,
+      "confusion": {
+        "both_yes": 27,
+        "both_no": 1,
+        "human_yes_method_no": 1,
+        "human_no_method_yes": 1
+      }
+    },
+    {
+      "method": "Sentence NLI (threshold 0.5)",
+      "n": 30,
+      "accuracy": 0.6,
+      "kappa": 0.03225806451612923,
+      "kappa_ci": [
+        -0.1764705882352943,
+        0.2553191489361707
+      ],
+      "faithful_rate": 0.6,
+      "confusion": {
+        "both_yes": 17,
+        "both_no": 1,
+        "human_yes_method_no": 11,
+        "human_no_method_yes": 1
+      }
+    },
+    {
+      "method": "Baseline: always 'faithful'",
+      "n": 30,
+      "accuracy": 0.9333333333333333,
+      "kappa": 0.0,
+      "kappa_ci": [
+        0.0,
+        0.0
+      ],
+      "faithful_rate": 1.0,
+      "confusion": {
+        "both_yes": 28,
+        "both_no": 0,
+        "human_yes_method_no": 0,
+        "human_no_method_yes": 2
+      }
+    }
+  ],
+  "sweep": [
+    {
+      "threshold": 0.1,
+      "accuracy": 0.7333333333333333,
+      "kappa": 0.10447761194029842,
+      "faithful_rate": 0.7333333333333333
+    },
+    {
+      "threshold": 0.2,
+      "accuracy": 0.6666666666666666,
+      "kappa": 0.062499999999999785,
+      "faithful_rate": 0.6666666666666666
+    },
+    {
+      "threshold": 0.3,
+      "accuracy": 0.6333333333333333,
+      "kappa": 0.046242774566473716,
+      "faithful_rate": 0.6333333333333333
+    },
+    {
+      "threshold": 0.4,
+      "accuracy": 0.6,
+      "kappa": 0.03225806451612923,
+      "faithful_rate": 0.6
+    },
+    {
+      "threshold": 0.5,
+      "accuracy": 0.6,
+      "kappa": 0.03225806451612923,
+      "faithful_rate": 0.6
+    },
+    {
+      "threshold": 0.6,
+      "accuracy": 0.5666666666666667,
+      "kappa": 0.02010050251256294,
+      "faithful_rate": 0.5666666666666667
+    },
+    {
+      "threshold": 0.7,
+      "accuracy": 0.5333333333333333,
+      "kappa": 0.009433962264151004,
+      "faithful_rate": 0.5333333333333333
+    },
+    {
+      "threshold": 0.8,
+      "accuracy": 0.5,
+      "kappa": 0.0,
+      "faithful_rate": 0.5
+    },
+    {
+      "threshold": 0.9,
+      "accuracy": 0.4666666666666667,
+      "kappa": -0.00840336134453787,
+      "faithful_rate": 0.4666666666666667
+    }
+  ],
+  "qids": [
+    "q001",
+    "q002",
+    "q004",
+    "q006",
+    "q007",
+    "q008",
+    "q010",
+    "q011",
+    "q012",
+    "q013",
+    "q015",
+    "q016",
+    "q018",
+    "q022",
+    "q023",
+    "q025",
+    "q031",
+    "q032",
+    "q033",
+    "q038",
+    "q039",
+    "q040",
+    "q041",
+    "q042",
+    "q043",
+    "q044",
+    "q046",
+    "q048",
+    "q049",
+    "q051"
+  ],
+  "disagreements": [
+    "q001",
+    "q006",
+    "q007",
+    "q013",
+    "q015",
+    "q018",
+    "q022",
+    "q025",
+    "q031",
+    "q039",
+    "q041",
+    "q043",
+    "q049"
+  ]
+}

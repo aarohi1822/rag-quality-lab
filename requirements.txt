@@ -1,0 +1,13 @@
+# Python 3.12. Same pinned ML stack as my RAGNova project (known to work on macOS arm64).
+#   python3.12 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
+sentence-transformers==3.0.1
+transformers==4.44.2
+torch==2.3.1
+faiss-cpu==1.8.0.post1
+numpy==1.26.4
+rank-bm25==0.2.2
+langchain-text-splitters==0.2.4
+sentencepiece==0.2.0   # tokenizer for the DeBERTa NLI model
+protobuf==4.25.3
+requests==2.32.3
+pytest==8.3.3
